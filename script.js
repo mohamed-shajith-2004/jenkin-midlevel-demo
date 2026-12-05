@@ -1,7 +1,7 @@
 
 function showDetails(carName) {
     alert("You selected: " + carName +
-          "\nWelcome to CARZONE!");
+          "\nWelcome to CAR MEGA ZONE!");
 }
 
 function contactUs() {
